@@ -1,0 +1,8 @@
+room_type_id,room_type,max_adults,max_children,base_price
+RT01,Standard Single,1,0,4200
+RT02,Standard Double,2,1,5900
+RT03,Superior Double,2,2,7600
+RT04,Family Room,3,3,9800
+RT05,Junior Suite,3,2,12500
+RT06,Suite,4,2,17800
+RT07,Executive Suite,4,3,24500

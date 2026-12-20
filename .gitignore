@@ -1,0 +1,6 @@
+logs/
+config/
+plugins/
+data/stage/
+data/output/
+.env

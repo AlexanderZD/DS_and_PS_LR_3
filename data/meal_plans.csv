@@ -1,0 +1,5 @@
+meal_plan_id,meal_plan,price_per_adult,price_per_child
+MP00,Room Only,0,0
+MP01,Breakfast,1200,600
+MP02,Half Board,2700,1350
+MP03,Full Board,4300,2150
